@@ -1,0 +1,121 @@
+        body{
+            /* background-color: rgb(30,0,77); */
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Tajawal', sans-serif;
+        }
+        .bg-video {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;         
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.3);
+            z-index: -1;
+        }
+        .tasks-table{
+            width: 60%;
+            background-color: rgb(239,239,239);
+            /* height: 500px; */
+            margin-top: 130px;
+            position: relative;
+        }
+
+        button{
+            border: none;
+            font-size: 20px;
+            box-shadow: 0px 3px 5px rgba(168,168,168,0.38);
+            box-sizing: border-box; 
+            padding: 0;
+        }
+        button.circular{
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            line-height: 0;
+            cursor: pointer;
+        }
+        .task{
+            display: flex;
+            background-color: white;
+            /* background-color: rgb(158,253,160); */
+            border-bottom: solid black 1px;
+            transition: box-shadow 0.2s;
+        }
+        .completed{
+            display: flex;
+            background-color: rgb(158,253,160);
+            border-bottom: solid black 1px;
+            transition: box-shadow 0.2s;
+        }
+        .task:hover{
+            box-shadow: 0px 3px 15px rgba(97,97,97,0.843);
+            
+        }
+    .modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+    .modal-overlay.open {
+        display: flex;
+    }
+    .modal {
+        background: white;
+        padding: 24px;
+        border-radius: 12px;
+        width: 320px;
+        max-width: 90%;
+        direction: rtl;
+        box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.3);
+    }
+    .modal h3 {
+        margin: 0;
+        color: rgb(92,52,155);
+    }
+    .modal input {
+        width: 100%;
+        padding: 10px;
+        margin: 12px 0;
+        font-size: 18px;
+        font-family: inherit;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        box-sizing: border-box;
+    }
+    .modal-actions {
+        display: flex;
+        justify-content: flex-end;
+        gap: 8px;
+    }
+    .text-btn {
+        padding: 8px 16px;
+        font-size: 16px;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+    .text-btn.primary {
+        background: rgb(92,52,155);
+        color: white;
+    }
+
+    .text-btn.danger {
+        background: red;
+        color: white;
+    }
+    .modal p {
+        margin: 8px 0 0;
+        color: #555;
+    }

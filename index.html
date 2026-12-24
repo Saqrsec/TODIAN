@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todian</title>
+    <!-- FAVICON -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+    <!-- EXTERNAL LIBRARIES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=add,check,delete,edit,cancel,calendar_month" />
+    <link rel="stylesheet" href="./style.css">   
+</head>
+<body>
+    <video class="bg-video" autoplay muted loop playsinline>
+        <source src="./bg.mp4" type="video/mp4">
+    </video>
+<!-- ADD MODAL SECTION -->
+    <div class="modal-overlay" id="modal">
+        <div class="modal">
+            <h3>Add Task</h3>
+            <input type="text" id="task-input" placeholder="Enter task name">
+            <div class="modal-actions">
+                <button id="cancel-btn" class="text-btn">cancel</button>
+                <button id="save-btn" class="text-btn primary">save</button>
+           </div>
+        </div>
+    </div>
+<!--// ADD MODAL SECTION //-->
+
+<!-- DELETE MODAL SECTION -->
+<div class="modal-overlay" id="delete-modal">
+    <div class="modal">
+        <h3>Delete Task</h3>
+        <p id="delete-text"></p>
+        <div class="modal-actions">
+            <button id="delete-cancel-btn" class="text-btn">cancel</button>
+            <button id="delete-confirm-btn" class="text-btn danger">delete</button>
+        </div>
+    </div>
+</div>
+<!--// DELETE MODAL SECTION //-->
+
+<!-- EDIT MODAL SECTION -->
+<div class="modal-overlay" id="edit-modal">
+    <div class="modal">
+        <h3>Edit Task</h3>
+        <input type="text" id="edit-input" placeholder="Type the New Task Name">
+        <div class="modal-actions">
+            <button id="edit-cancel-btn" class="text-btn">cancel</button>
+            <button id="edit-save-btn" class="text-btn primary">save</button>
+        </div>
+    </div>
+</div>
+<!--// EDIT MODAL SECTION //-->
+
+
+<div style="direction: rtl;">
+        <!-- CENTER DIV -->
+        <div style="display: flex;justify-content: center;align-items: center;">
+            <!-- TASKS TABLE -->
+            <div class="tasks-table">
+                <!-- HEADER -->
+                <div style="background: rgb(92,52,155);color: white; padding-top: 8px;padding-bottom: 8px;text-align: center; ">
+                    <h1 style="display: inline;">Let's Do Something Useful</h1>
+                    <button class="circular" id="add-btn" style="float: right; background: white;margin-right: 10px;">
+                       <span class="material-symbols-outlined">
+                            add
+                        </span>
+                    </button>
+                </div>
+                <!--// HEADER //-->
+                <!-- TASKS -->
+                <div id="tasks" style="padding: 20px;margin: auto;">
+                    <!-- TASK -->
+                    
+                    <!--// TASK //-->
+
+                </div>
+                <!-- // TASKS //-->
+
+
+            </div>
+            <!-- // TASKS TABLE //-->
+
+        </div>
+        <!-- // CENTER DIV //-->
+
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
